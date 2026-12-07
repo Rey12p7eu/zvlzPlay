@@ -1,483 +1,483 @@
 [
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
-        "fileHash": "sha256-975bf282741e41340d748e0f58315a122080d8c9fb4300eea89e7d80f6b554a8",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 29299,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 7,
-        "internalName": "Alqanime",
-        "description": "Nonton & Download Anime Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Alqanime.cs3",
-        "name": "Alqanime"
-    },
-    {
-        "iconUrl": "https://asianctv.net/favicon.ico",
-        "fileHash": "sha256-9f2e261b40d5e050a2755ec25e3aec0403e1c15634ca7c93b423c1fcd182adb4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 42059,
-        "status": 3,
-        "language": "en",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "Dramacool",
-        "description": "Asian Drama, Movies and Shows English Sub",
-        "url": "https://cloudstream.zvlz.my.id/builds/Dramacool.cs3",
-        "name": "Dramacool"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/gomunime.png",
-        "fileHash": "sha256-acdfbb0bdf25de7bcdc6b76711f286708e29b66f94128e38f219b0018d0272f8",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 19629,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 3,
-        "internalName": "Gomunime",
-        "description": "Streaming anime subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Gomunime.cs3",
-        "name": "Gomunime"
-    },
-    {
-        "iconUrl": "https://hentaicop.com/wp-content/uploads/2025/05/hencopwhite-2.png",
-        "fileHash": "sha256-35eaf6ac6fe5efac06e1b965302d0b388e570f1359f44b4cd9c77b53d68066d4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 12771,
-        "status": 0,
-        "language": "id",
-        "authors": [
-            "zvlz"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 1,
-        "internalName": "Hentaicop",
-        "description": "Nonton Hentai Sub Indo",
-        "url": "https://cloudstream.zvlz.my.id/builds/Hentaicop.cs3",
-        "name": "Hentaicop"
-    },
-    {
-        "iconUrl": "https://hentaihaven.com/wp-content/uploads/2022/02/cropped-cropped-hentaihavenico-192x1921-1-192x192.png",
-        "fileHash": "sha256-f9828441eec91e3a38e171e828413fe08359026493bf783efd2ded8e982d5f3b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 17782,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 1,
-        "internalName": "Hentaihaven",
-        "description": "Watch free Hentai streaming",
-        "url": "https://cloudstream.zvlz.my.id/builds/Hentaihaven.cs3",
-        "name": "Hentaihaven"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/idlix.png",
-        "fileHash": "sha256-35a138d2e7c6361b892ee35eda2eda04aa0979eebd82a7b796728ee29c49ad83",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 68055,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Hexated",
-            "Phisher98",
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TVSeries",
-            "AsianDrama",
-            "Anime"
-        ],
-        "version": 21,
-        "internalName": "Idlix",
-        "description": "Nonton Film & Series Streaming Idlix Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Idlix.cs3",
-        "name": "Idlix"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-        "fileHash": "sha256-cbc3debd5a14b1892147367d679b0624723d768eb6ed1a1e2cecf989423b3ef5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 20999,
-        "status": 3,
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Live"
-        ],
-        "version": 3,
-        "internalName": "IPTV",
-        "description": "Tonton saluran TV Indonesia via IPTV",
-        "url": "https://cloudstream.zvlz.my.id/builds/IPTV.cs3",
-        "name": "IPTV",
-        "jarHash": "sha256-4e63ed6484d830f4e9f145c446883d85349a9892a98ae840794765ff725f882e"
-    },
-    {
-        "iconUrl": "https://cdn.kingbokep.video/favicon-32x32.png",
-        "fileHash": "sha256-f156b9a71425fc07d4bba8063bc9b536e963ed4162be4ad43415b4ab850c1152",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 18104,
-        "status": 0,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 2,
-        "internalName": "King",
-        "description": "KingBokep provider",
-        "url": "https://cloudstream.zvlz.my.id/builds/King.cs3",
-        "name": "King"
-    },
-    {
-        "iconUrl": "https://185.169.252.47/wp-content/uploads/2025/06/favicon.ico",
-        "fileHash": "sha256-3cb5642b4409331dd3bdffaec0d352c410aa41a17dad5a6d012ab6431492d2ff",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 27461,
-        "status": 0,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "NSFW"
-        ],
-        "version": 2,
-        "internalName": "KingV2",
-        "description": "KingV2 provider for KingBokep (alternate host)",
-        "url": "https://cloudstream.zvlz.my.id/builds/KingV2.cs3",
-        "name": "KingV2"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuramanime.png",
-        "fileHash": "sha256-dd508b2121e65d6d818e4a046a06f5d59f21ef763ea34d8793ebed720f49798c",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 34126,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "Donghua",
-            "OVA"
-        ],
-        "version": 9,
-        "internalName": "Kuramanime",
-        "description": "Anime, Donghua, Movie Sub Indo Terlengkap & Terupdate",
-        "url": "https://cloudstream.zvlz.my.id/builds/Kuramanime.cs3",
-        "name": "Kuramanime"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuronime.png",
-        "fileHash": "sha256-b8a6c25e3b4d73600087c148dcac842cd2079ec982f73e592ea711696c5b4575",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 28906,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 5,
-        "internalName": "Kuronime",
-        "description": "Anime Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Kuronime.cs3",
-        "name": "Kuronime"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/layarkaca.png",
-        "fileHash": "sha256-6cfa70e3778c8d7fe2c035389b4493247f217b4b100cc908483a304dda62079f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 42416,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Hexated",
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "AsianDrama",
-            "AnimeMovie"
-        ],
-        "version": 8,
-        "internalName": "LayarKaca",
-        "description": "Nonton Film Streaming Movie Layarkaca21 Lk21 Dunia21 Bioskop Cinema 21 Box Office Subtitle Indonesia Gratis Online",
-        "url": "https://cloudstream.zvlz.my.id/builds/LayarKaca.cs3",
-        "name": "LayarKaca"
-    },
-    {
-        "iconUrl": "https://www.loklok.tv/favicon.ico",
-        "fileHash": "sha256-11e423052c98ea0d53e37385959e1eb75681744d11f2e908330a5122e272b987",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 43376,
-        "status": 3,
-        "language": "en",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 3,
-        "internalName": "Loklok",
-        "description": "Watch Movies, TV Series, Anime & Asian Drama with subtitles",
-        "url": "https://cloudstream.zvlz.my.id/builds/Loklok.cs3",
-        "name": "Loklok"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/moviebox.png",
-        "fileHash": "sha256-7b0828fbf0cf93682d68799dd8a13b9d1ba076f7dadfd6a6b736876ed5acf641",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 36042,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 5,
-        "internalName": "Moviebox",
-        "description": "Movie Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Moviebox.cs3",
-        "name": "Moviebox"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/nontonanimeid.png",
-        "fileHash": "sha256-bdde48c977e731085b6946bdd54260ba1f9e72633c32f33005634bd3fd3b56b7",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 35916,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 7,
-        "internalName": "Nontonanimeid",
-        "description": "Nonton Streaming Anime Sub Indo",
-        "url": "https://cloudstream.zvlz.my.id/builds/Nontonanimeid.cs3",
-        "name": "Nontonanimeid"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/otakudesu.png",
-        "fileHash": "sha256-2963d11d254f91d22ebf6437df07c1d510a163c27af5e29e317243d8101f1ae1",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 35731,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 5,
-        "internalName": "Otakudesu",
-        "description": "Streaming Anime Sub Indo",
-        "url": "https://cloudstream.zvlz.my.id/builds/Otakudesu.cs3",
-        "name": "Otakudesu"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/pencurimovie.png",
-        "fileHash": "sha256-87117c059e7c4f0c1321a42c0a365f2af5d77fc473834dc48a600fd144d3a6c3",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 14763,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Phisher98",
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 6,
-        "internalName": "Pencurimovie",
-        "description": "Nonton Film & Serial Streaming Online",
-        "url": "https://cloudstream.zvlz.my.id/builds/Pencurimovie.cs3",
-        "name": "Pencurimovie"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/samehadaku.png",
-        "fileHash": "sha256-a98d591de3c2de46ac9716857463745d4db4c30f74045ef7a078f53c4dcd480f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 27939,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Zivalez",
-            "Asm0d3usX"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "OVA",
-            "Anime"
-        ],
-        "version": 11,
-        "internalName": "Samehadaku",
-        "description": "Nonton & Download Anime Streaming Sub Indo",
-        "url": "https://cloudstream.zvlz.my.id/builds/Samehadaku.cs3",
-        "name": "Samehadaku"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/sokuja.png",
-        "fileHash": "sha256-40fa0d070304536b63490655f34c3adee5e9bdc987995b64077597495b827d74",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 29559,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "AnimeMovie",
-            "Anime",
-            "OVA"
-        ],
-        "version": 2,
-        "internalName": "Sokuja",
-        "description": "Anime Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Sokuja.cs3",
-        "name": "Sokuja"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
-        "fileHash": "sha256-5330067c75cde7aabfdcabd2d4058f9c5010ae1a96c8f427d16d870cfbc43bd3",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 17272,
-        "status": 3,
-        "authors": [
-            "CranberrySoup",
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Live"
-        ],
-        "version": 6,
-        "internalName": "Twitch",
-        "description": "Watch livestreams from Twitch",
-        "url": "https://cloudstream.zvlz.my.id/builds/Twitch.cs3",
-        "name": "Twitch",
-        "jarHash": "sha256-b9bb4daec56f26bf3a2dd5e3be08137458bb8d1718b49688013f147b53bc798b"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/winbu.png",
-        "fileHash": "sha256-1215d053ab1d593d1dc9a19b9f418b527e4effa2404172d8394492f450adccc1",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 23073,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 11,
-        "internalName": "Winbu",
-        "description": "Nonton Anime, Donghua, Film, dan TV Show Subtitle Indonesia",
-        "url": "https://cloudstream.zvlz.my.id/builds/Winbu.cs3",
-        "name": "Winbu"
-    },
-    {
-        "iconUrl": "https://cloudstream.zvlz.my.id/icon/zoronime.png",
-        "fileHash": "sha256-b5d16fb5d9eae23327b88098978d4eb9d04b644d990f047f804cf558ebbb919e",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-        "fileSize": 20103,
-        "status": 3,
-        "language": "id",
-        "authors": [
-            "Zivalez"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 2,
-        "internalName": "Zoronime",
-        "description": "Streaming anime sub Indo",
-        "url": "https://cloudstream.zvlz.my.id/builds/Zoronime.cs3",
-        "name": "Zoronime"
-    }
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "fileHash": "sha256-975bf282741e41340d748e0f58315a122080d8c9fb4300eea89e7d80f6b554a8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 29299,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 7,
+    "internalName": "Alqanime",
+    "description": "Nonton & Download Anime Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Alqanime.cs3",
+    "name": "Alqanime"
+  },
+  {
+    "iconUrl": "https://asianctv.net/favicon.ico",
+    "fileHash": "sha256-9f2e261b40d5e050a2755ec25e3aec0403e1c15634ca7c93b423c1fcd182adb4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 42059,
+    "status": 3,
+    "language": "en",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "Dramacool",
+    "description": "Asian Drama, Movies and Shows English Sub",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Dramacool.cs3",
+    "name": "Dramacool"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/gomunime.png",
+    "fileHash": "sha256-acdfbb0bdf25de7bcdc6b76711f286708e29b66f94128e38f219b0018d0272f8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 19629,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 3,
+    "internalName": "Gomunime",
+    "description": "Streaming anime subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Gomunime.cs3",
+    "name": "Gomunime"
+  },
+  {
+    "iconUrl": "https://hentaicop.com/wp-content/uploads/2025/05/hencopwhite-2.png",
+    "fileHash": "sha256-3ed206bfd70951884baced05b1f3d5bc044d60987d8ec0078fa537c1185c99c7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 16810,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "zvlz"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 2,
+    "internalName": "Hentaicop",
+    "description": "Nonton Hentai Sub Indo",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Hentaicop.cs3",
+    "name": "Hentaicop"
+  },
+  {
+    "iconUrl": "https://hentaihaven.com/wp-content/uploads/2022/02/cropped-cropped-hentaihavenico-192x1921-1-192x192.png",
+    "fileHash": "sha256-f9828441eec91e3a38e171e828413fe08359026493bf783efd2ded8e982d5f3b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 17782,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "Hentaihaven",
+    "description": "Watch free Hentai streaming",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Hentaihaven.cs3",
+    "name": "Hentaihaven"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/idlix.png",
+    "fileHash": "sha256-35a138d2e7c6361b892ee35eda2eda04aa0979eebd82a7b796728ee29c49ad83",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 68055,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Hexated",
+      "Phisher98",
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TVSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 21,
+    "internalName": "Idlix",
+    "description": "Nonton Film & Series Streaming Idlix Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Idlix.cs3",
+    "name": "Idlix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
+    "fileHash": "sha256-cbc3debd5a14b1892147367d679b0624723d768eb6ed1a1e2cecf989423b3ef5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 20999,
+    "status": 3,
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "IPTV",
+    "description": "Tonton saluran TV Indonesia via IPTV",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/IPTV.cs3",
+    "name": "IPTV",
+    "jarHash": "sha256-4e63ed6484d830f4e9f145c446883d85349a9892a98ae840794765ff725f882e"
+  },
+  {
+    "iconUrl": "https://cdn.kingbokep.video/favicon-32x32.png",
+    "fileHash": "sha256-ecea8292e7d45ce7241bdd16d823276fdcb721ab0d360c99cf95799739831b30",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 18021,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "King",
+    "description": "KingBokep provider",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/King.cs3",
+    "name": "King"
+  },
+  {
+    "iconUrl": "https://185.169.252.47/wp-content/uploads/2025/06/favicon.ico",
+    "fileHash": "sha256-965a9d8076ba73d47dd334cdc88bff22f298ce70897d08eef4c430d8829dbc9d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 19237,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "KingV2",
+    "description": "KingV2 provider for KingBokep (alternate host)",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/KingV2.cs3",
+    "name": "KingV2"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuramanime.png",
+    "fileHash": "sha256-dd508b2121e65d6d818e4a046a06f5d59f21ef763ea34d8793ebed720f49798c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 34126,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Donghua",
+      "OVA"
+    ],
+    "version": 9,
+    "internalName": "Kuramanime",
+    "description": "Anime, Donghua, Movie Sub Indo Terlengkap & Terupdate",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Kuramanime.cs3",
+    "name": "Kuramanime"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/kuronime.png",
+    "fileHash": "sha256-b8a6c25e3b4d73600087c148dcac842cd2079ec982f73e592ea711696c5b4575",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 28906,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 5,
+    "internalName": "Kuronime",
+    "description": "Anime Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Kuronime.cs3",
+    "name": "Kuronime"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/layarkaca.png",
+    "fileHash": "sha256-6cfa70e3778c8d7fe2c035389b4493247f217b4b100cc908483a304dda62079f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 42416,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Hexated",
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "AnimeMovie"
+    ],
+    "version": 8,
+    "internalName": "LayarKaca",
+    "description": "Nonton Film Streaming Movie Layarkaca21 Lk21 Dunia21 Bioskop Cinema 21 Box Office Subtitle Indonesia Gratis Online",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/LayarKaca.cs3",
+    "name": "LayarKaca"
+  },
+  {
+    "iconUrl": "https://www.loklok.tv/favicon.ico",
+    "fileHash": "sha256-11e423052c98ea0d53e37385959e1eb75681744d11f2e908330a5122e272b987",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 43376,
+    "status": 3,
+    "language": "en",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "Loklok",
+    "description": "Watch Movies, TV Series, Anime & Asian Drama with subtitles",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Loklok.cs3",
+    "name": "Loklok"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/moviebox.png",
+    "fileHash": "sha256-7b0828fbf0cf93682d68799dd8a13b9d1ba076f7dadfd6a6b736876ed5acf641",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 36042,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "Moviebox",
+    "description": "Movie Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Moviebox.cs3",
+    "name": "Moviebox"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/nontonanimeid.png",
+    "fileHash": "sha256-bdde48c977e731085b6946bdd54260ba1f9e72633c32f33005634bd3fd3b56b7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 35916,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 7,
+    "internalName": "Nontonanimeid",
+    "description": "Nonton Streaming Anime Sub Indo",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Nontonanimeid.cs3",
+    "name": "Nontonanimeid"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/otakudesu.png",
+    "fileHash": "sha256-2963d11d254f91d22ebf6437df07c1d510a163c27af5e29e317243d8101f1ae1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 35731,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 5,
+    "internalName": "Otakudesu",
+    "description": "Streaming Anime Sub Indo",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Otakudesu.cs3",
+    "name": "Otakudesu"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/pencurimovie.png",
+    "fileHash": "sha256-87117c059e7c4f0c1321a42c0a365f2af5d77fc473834dc48a600fd144d3a6c3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 14763,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Phisher98",
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "Pencurimovie",
+    "description": "Nonton Film & Serial Streaming Online",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Pencurimovie.cs3",
+    "name": "Pencurimovie"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/samehadaku.png",
+    "fileHash": "sha256-a98d591de3c2de46ac9716857463745d4db4c30f74045ef7a078f53c4dcd480f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 27939,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Zivalez",
+      "Asm0d3usX"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 11,
+    "internalName": "Samehadaku",
+    "description": "Nonton & Download Anime Streaming Sub Indo",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Samehadaku.cs3",
+    "name": "Samehadaku"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/sokuja.png",
+    "fileHash": "sha256-40fa0d070304536b63490655f34c3adee5e9bdc987995b64077597495b827d74",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 29559,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 2,
+    "internalName": "Sokuja",
+    "description": "Anime Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Sokuja.cs3",
+    "name": "Sokuja"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+    "fileHash": "sha256-5330067c75cde7aabfdcabd2d4058f9c5010ae1a96c8f427d16d870cfbc43bd3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 17272,
+    "status": 3,
+    "authors": [
+      "CranberrySoup",
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 6,
+    "internalName": "Twitch",
+    "description": "Watch livestreams from Twitch",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Twitch.cs3",
+    "name": "Twitch",
+    "jarHash": "sha256-b9bb4daec56f26bf3a2dd5e3be08137458bb8d1718b49688013f147b53bc798b"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/winbu.png",
+    "fileHash": "sha256-1215d053ab1d593d1dc9a19b9f418b527e4effa2404172d8394492f450adccc1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 23073,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 11,
+    "internalName": "Winbu",
+    "description": "Nonton Anime, Donghua, Film, dan TV Show Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Winbu.cs3",
+    "name": "Winbu"
+  },
+  {
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/zoronime.png",
+    "fileHash": "sha256-b5d16fb5d9eae23327b88098978d4eb9d04b644d990f047f804cf558ebbb919e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 20103,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 2,
+    "internalName": "Zoronime",
+    "description": "Streaming anime sub Indo",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Zoronime.cs3",
+    "name": "Zoronime"
+  }
 ]
