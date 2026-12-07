@@ -11,6 +11,9 @@
 
 *A quiet extension repository for Anime, Movies, TV Series, Asian Drama, and Donghua.*
 
+> [!NOTE]
+> **Maintained fork** of [Zivalez/zvlzPlay](https://github.com/Zivalez/zvlzPlay). The NSFW providers Hentaicop, King and KingV2 were broken upstream and have been fixed here (Dec 2026); all plugin files are served from this fork. Original work by Zivalez.
+
 <br>
 
 <a href="https://github.com/Zivalez/zvlzPlay/tree/builds"><img src="https://img.shields.io/badge/last%20update-05%20Dec%202026%2006%3A11-aa472a?style=flat-square&labelColor=aa472a&color=fdf0d7" alt="Last update"/></a>&ensp;
