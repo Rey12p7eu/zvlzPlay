@@ -152,10 +152,10 @@
   },
   {
     "iconUrl": "https://cdn.kingbokep.video/favicon-32x32.png",
-    "fileHash": "sha256-ecea8292e7d45ce7241bdd16d823276fdcb721ab0d360c99cf95799739831b30",
+    "fileHash": "sha256-1ba3951207ea29ed40f17a4b0c46f4869c54776a1cf345808d42846a6e7f8a5c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-    "fileSize": 18021,
+    "fileSize": 11550,
     "status": 1,
     "language": "id",
     "authors": [
@@ -164,18 +164,18 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "King",
     "description": "KingBokep provider",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/King.cs3",
     "name": "King"
   },
   {
-    "iconUrl": "https://185.169.252.47/wp-content/uploads/2025/06/favicon.ico",
-    "fileHash": "sha256-965a9d8076ba73d47dd334cdc88bff22f298ce70897d08eef4c430d8829dbc9d",
+    "iconUrl": "https://cdn.kingbokep.video/favicon-32x32.png",
+    "fileHash": "sha256-1fdd1b6596394fb4fca05030dd91bae3f2bc87e1fcb94ec6740391b9fe7d2a33",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-    "fileSize": 19237,
+    "fileSize": 14962,
     "status": 1,
     "language": "id",
     "authors": [
@@ -184,7 +184,7 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "KingV2",
     "description": "KingV2 provider for KingBokep (alternate host)",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/KingV2.cs3",
