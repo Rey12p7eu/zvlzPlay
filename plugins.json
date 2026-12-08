@@ -522,10 +522,10 @@
   },
   {
     "iconUrl": "https://www.indoav.com/img/favicon/favicon-32x32.png",
-    "fileHash": "sha256-d411010b475e775c2f953656c0f2888f923c0c70630a8566c1f60bb46728e14d",
+    "fileHash": "sha256-510f682aaa20bf9957338a11bed346d51ee4f41a454bd0ba159d465452b848b5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
-    "fileSize": 14865,
+    "fileSize": 14780,
     "status": 1,
     "language": "id",
     "authors": [
@@ -534,7 +534,7 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "IndoAv",
     "description": "IndoAv provider",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/IndoAv.cs3",
