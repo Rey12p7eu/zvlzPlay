@@ -479,5 +479,45 @@
     "description": "Streaming anime sub Indo",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Zoronime.cs3",
     "name": "Zoronime"
+  },
+  {
+    "iconUrl": "https://www.sebokep.com/wp-content/uploads/2024/09/favicon.ico",
+    "fileHash": "sha256-00dfb56fdbb0ec54be3904323085bda578816a345c4486d03fe32a04a95bef81",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
+    "fileSize": 12979,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Rey12p7eu"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "Sebokep",
+    "description": "Sebokep provider",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Sebokep.cs3",
+    "name": "Sebokep"
+  },
+  {
+    "iconUrl": "https://bokepi.com/favicon.svg",
+    "fileHash": "sha256-f1642ec708de932e0311a24a38a4f00166a1b0dfb7623cd7b67198d956f3bf5c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
+    "fileSize": 12257,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Rey12p7eu"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 1,
+    "internalName": "Bokepi",
+    "description": "Bokepi provider",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Bokepi.cs3",
+    "name": "Bokepi"
   }
 ]
