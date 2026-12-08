@@ -482,10 +482,10 @@
   },
   {
     "iconUrl": "https://www.sebokep.com/wp-content/uploads/2024/09/favicon.ico",
-    "fileHash": "sha256-8b92ff33b5ed3073fb0ecee13b586b8959279b0442289da6592e1c8796be36a3",
+    "fileHash": "sha256-123653ef0a821fa5b87fd874999330bf71f4e89e4cf5caeb18cebfdd166f12bf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
-    "fileSize": 13307,
+    "fileSize": 13806,
     "status": 1,
     "language": "id",
     "authors": [
@@ -494,7 +494,7 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Sebokep",
     "description": "Sebokep provider",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Sebokep.cs3",
@@ -502,10 +502,30 @@
   },
   {
     "iconUrl": "https://bokepi.com/favicon.svg",
-    "fileHash": "sha256-122eb41961a0ae098c9f6ac1021468b17fd0da5b8e47425a9c8acd277a6e80b8",
+    "fileHash": "sha256-0fa8442cde07eb7fa31efe0df7990fb15383de4ec282814a9b98abb33fabcc1f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
-    "fileSize": 12257,
+    "fileSize": 12521,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Rey12p7eu"
+    ],
+    "tvTypes": [
+      "NSFW"
+    ],
+    "version": 3,
+    "internalName": "Bokepi",
+    "description": "Bokepi provider",
+    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Bokepi.cs3",
+    "name": "Bokepi"
+  },
+  {
+    "iconUrl": "https://www.indoav.com/img/favicon/favicon-32x32.png",
+    "fileHash": "sha256-d411010b475e775c2f953656c0f2888f923c0c70630a8566c1f60bb46728e14d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
+    "fileSize": 14865,
     "status": 1,
     "language": "id",
     "authors": [
@@ -515,26 +535,6 @@
       "NSFW"
     ],
     "version": 2,
-    "internalName": "Bokepi",
-    "description": "Bokepi provider",
-    "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/Bokepi.cs3",
-    "name": "Bokepi"
-  },
-  {
-    "iconUrl": "https://www.indoav.com/img/favicon/favicon-32x32.png",
-    "fileHash": "sha256-f9698bf33488fda5b04e9652c5b6f5bae19123e575422d0fc4ff259d6f3d2098",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Rey12p7eu/zvlzPlay",
-    "fileSize": 14099,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "Rey12p7eu"
-    ],
-    "tvTypes": [
-      "NSFW"
-    ],
-    "version": 1,
     "internalName": "IndoAv",
     "description": "IndoAv provider",
     "url": "https://raw.githubusercontent.com/Rey12p7eu/zvlzPlay/builds/IndoAv.cs3",
